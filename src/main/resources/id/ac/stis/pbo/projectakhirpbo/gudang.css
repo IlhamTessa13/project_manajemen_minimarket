@@ -1,0 +1,112 @@
+
+.sidebar {
+    -fx-background-color: #374151;
+    -fx-padding: 0;
+    -fx-min-width: 250px;
+    -fx-max-width: 250px;
+    -fx-pref-width: 250px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 2, 0);
+}
+
+.sidebar-title {
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-padding: 30 25 25 25;
+    -fx-alignment: center-left;
+    -fx-border-color: transparent transparent #4b5563 transparent;
+    -fx-border-width: 0 0 0 0;
+}
+
+.nav-menu {
+    -fx-padding: 20 15 0 15;
+    -fx-spacing: 8;
+}
+
+.nav-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #ecf0f1;
+    -fx-font-size: 14px;
+    -fx-padding: 15px 16px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-min-width: 200px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+
+}
+
+.nav-button:hover {
+    -fx-background-color: #34495e;
+    -fx-text-fill: white;
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.nav-button-logout:pressed {
+    -fx-background-color: #c0392b;
+}
+
+/* Active/Selected button state */
+.nav-button.active {
+    -fx-background-color: #3498db !important;
+    -fx-text-fill: white !important;
+    -fx-font-weight: bold;
+}
+
+.nav-button.active:hover {
+    -fx-background-color: #2980b9 !important;
+}
+
+.content-pane {
+    -fx-background-color: #f8fafc;
+    -fx-padding: 40 40 40 60;
+}
+
+.content-title {
+    -fx-font-size: 28px;
+    -fx-text-fill: #1e293b;
+    -fx-font-weight: bold;
+}
+
+
+/* Logout button container - DIUBAH */
+.logout-container {
+    -fx-padding: 20 15 25 15; /* Memberi padding kiri dan kanan */
+}
+
+/* Logout button - DIUBAH */
+.nav-button.logout {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-margin: 0; /* Margin horizontal dihapus */
+}
+
+.nav-button.logout:hover {
+    -fx-background-color: #b91c1c;
+    -fx-text-fill: white;
+}
+
+
+/* Styling khusus untuk Dashboard content */
+.dashboard-container {
+    -fx-padding: 20 0 0 20;
+}
+
+.stats-grid {
+    -fx-padding: 0 0 0 10;
+}
+
+.recent-items-section {
+    -fx-padding: 20 0 0 10;
+}
+
+.nav-button-tambah {
+    -fx-background-color: #27ae60;
+}
+
+.nav-button-tambah:hover {
+
+    -fx-background-color: green;
+    -fx-cursor: hand;
+}

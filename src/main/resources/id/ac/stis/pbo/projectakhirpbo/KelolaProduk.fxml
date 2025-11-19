@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" alignment="TOP_CENTER" xmlns:fx="http://javafx.com/fxml">
+    <Label text="Kelola Produk" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+    <TableView prefWidth="600">
+        <columns>
+            <TableColumn text="Kode Produk" prefWidth="150"/>
+            <TableColumn text="Nama Produk" prefWidth="150"/>
+            <TableColumn text="Stok" prefWidth="100"/>
+            <TableColumn text="Harga" prefWidth="150"/>
+        </columns>
+    </TableView>
+
+    <HBox spacing="10">
+        <Button text="Tambah"/>
+        <Button text="Edit"/>
+        <Button text="Hapus"/>
+    </HBox>
+</VBox>

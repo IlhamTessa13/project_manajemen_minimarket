@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" alignment="TOP_CENTER" xmlns:fx="http://javafx.com/fxml">
+    <Label text="Laporan Penjualan" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+    <TableView prefWidth="600">
+        <columns>
+            <TableColumn text="ID Transaksi" prefWidth="150"/>
+            <TableColumn text="Tanggal" prefWidth="150"/>
+            <TableColumn text="Total" prefWidth="150"/>
+            <TableColumn text="Kasir" prefWidth="150"/>
+        </columns>
+    </TableView>
+
+    <HBox spacing="10">
+        <Button text="Export"/>
+        <Button text="Cetak"/>
+    </HBox>
+</VBox>

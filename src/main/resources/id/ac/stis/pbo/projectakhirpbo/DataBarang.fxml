@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="20" xmlns:fx="http://javafx.com/fxml"
+      stylesheets="gudang.css"
+      fx:controller="id.ac.stis.pbo.projectakhirpbo.DataBarangController"
+      alignment="TOP_CENTER" styleClass="content-pane">
+
+    <!-- Search Bar -->
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="🔍" />
+        <TextField fx:id="searchField" promptText="Cari Kode Barang....." prefWidth="300"/>
+    </HBox>
+
+    <!-- Table View -->
+    <TableView fx:id="tableView" prefHeight="400" prefWidth="800">
+        <columnResizePolicy>
+            <TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/>
+        </columnResizePolicy>
+        <columns>
+            <TableColumn fx:id="kodeCol" text="📦 KODE" prefWidth="100"/>
+            <TableColumn fx:id="namaCol" text="NAMA BARANG" prefWidth="200"/>
+            <TableColumn fx:id="stokCol" text="STOK" prefWidth="80"/>
+            <TableColumn fx:id="hargaAsliCol" text="HARGA ASLI" prefWidth="100"/>
+            <TableColumn fx:id="hargaJualCol" text="HARGA JUAL" prefWidth="120"/>
+            <TableColumn fx:id="aksiCol" text="🔧 AKSI" prefWidth="200"/>
+        </columns>
+    </TableView>
+
+    <!-- Tambah Button -->
+    <Button text="+ Tambah Barang" onAction="#tambahBarang" styleClass="nav-button-tambah"/>
+
+</VBox>

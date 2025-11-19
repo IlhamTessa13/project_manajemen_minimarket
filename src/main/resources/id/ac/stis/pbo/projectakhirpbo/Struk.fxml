@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="id.ac.stis.pbo.projectakhirpbo.StrukController">
+    <children>
+        <VBox alignment="CENTER" spacing="10.0" style="-fx-padding: 20;">
+            <children>
+                <Label style="-fx-font-size: 18px; -fx-font-weight: bold;" text="SISTEM KASIR SIMMINA" />
+                <Label text="Jl. Otto Iskandardinata No.64C" />
+                <Label text="Telp: (021) 8191437" />
+                <Separator />
+
+                <HBox spacing="10.0">
+                    <children>
+                        <Label text="No. Transaksi:" />
+                        <Label fx:id="idTransaksiLabel" style="-fx-font-weight: bold;" />
+                    </children>
+                </HBox>
+
+                <HBox spacing="10.0">
+                    <children>
+                        <Label text="Tanggal:" />
+                        <Label fx:id="tanggalLabel" />
+                    </children>
+                </HBox>
+
+                <HBox spacing="10.0">
+                    <children>
+                        <Label text="Kasir:" />
+                        <Label fx:id="kasirLabel" />
+                    </children>
+                </HBox>
+
+                <Separator />
+
+                <TableView fx:id="tabelStruk" prefHeight="200.0">
+                    <columns>
+                        <TableColumn fx:id="namaBarangColumn" prefWidth="150.0" text="Item" />
+                        <TableColumn fx:id="jumlahColumn" prefWidth="50.0" text="Qty" />
+                        <TableColumn fx:id="hargaColumn" prefWidth="80.0" text="Harga" />
+                        <TableColumn fx:id="subtotalColumn" prefWidth="80.0" text="Subtotal" />
+                    </columns>
+                </TableView>
+
+                <Separator />
+
+                <HBox spacing="10.0">
+                    <children>
+                        <Label style="-fx-font-weight: bold;" text="TOTAL:" />
+                        <Label fx:id="totalLabel" style="-fx-font-weight: bold;" />
+                    </children>
+                </HBox>
+
+                <HBox spacing="10.0">
+                    <children>
+                        <Label text="BAYAR:" />
+                        <Label fx:id="bayarLabel" />
+                    </children>
+                </HBox>
+
+                <HBox spacing="10.0">
+                    <children>
+                        <Label text="KEMBALIAN:" />
+                        <Label fx:id="kembalianLabel" />
+                    </children>
+                </HBox>
+
+                <Separator />
+                <Label text="Terima kasih atas kunjungan Anda!" />
+                <Label text="Barang yang sudah dibeli tidak dapat dikembalikan" />
+
+                <HBox alignment="CENTER" spacing="10.0" style="-fx-padding: 10 0 0 0;">
+                    <children>
+                        <Button fx:id="cetakButton" onAction="#handleCetak" style="-fx-background-color: #007bff; -fx-text-fill: white;" text="🖨️ Cetak Struk" />
+                        <Button fx:id="tutupButton" onAction="#handleTutup" style="-fx-background-color: #6c757d; -fx-text-fill: white;" text="✖ Tutup" />
+                    </children>
+                </HBox>
+            </children>
+        </VBox>
+    </children>
+</VBox>

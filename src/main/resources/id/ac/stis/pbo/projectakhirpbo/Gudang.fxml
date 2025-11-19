@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="id.ac.stis.pbo.projectakhirpbo.GudangController"
+            stylesheets="@gudang.css">
+
+    <!-- Sidebar -->
+    <left>
+        <VBox styleClass="sidebar">
+            <!-- Header -->
+            <Label text="🏢  Sistem Gudang" styleClass="sidebar-title"/>
+
+            <!-- Navigation Menu -->
+            <VBox styleClass="nav-menu">
+                <Button fx:id="dashboardBtn" text="📊  Dashboard" onAction="#showDashboard" styleClass="nav-button"/>
+                <Button fx:id="dataBarangBtn" text="📦  Data Barang" onAction="#showDataBarang" styleClass="nav-button"/>
+            </VBox>
+
+            <!-- Spacer to push logout to bottom -->
+            <Region VBox.vgrow="ALWAYS"/>
+
+
+            <!-- Logout Section -->
+            <VBox styleClass="logout-container">
+                <Button text="🚪  Logout" onAction="#handleLogout" styleClass="nav-button,logout"/>
+            </VBox>
+        </VBox>
+    </left>
+
+    <!-- Main content -->
+    <center>
+        <StackPane fx:id="contentPane" styleClass="content-pane">
+        </StackPane>
+    </center>
+</BorderPane>
